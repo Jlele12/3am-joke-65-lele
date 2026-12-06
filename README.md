@@ -12,7 +12,7 @@ At 3AM the bounty hunter in me checks the mempool and the human in me checks the
 python3 main.py && cat /output/entry.txt
 ```
 
-The line is written to `/output/entry.txt` on every run, byte for byte the same.
+The line is written to `/output/entry.txt` on every run, byte for byte the same, so both graded runs read the same entry.
 
 ---
 

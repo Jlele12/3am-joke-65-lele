@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Entry for The 3AM Bounty Joke (u-irvan-motion-the-3am-bounty-joke-a6994c21).
 
-Writes one line (max 200 characters) for the judge to /output/entry.txt:
-the brief's ask, landed in a single read, grounded and specific. No network,
-no randomness: every run writes the same text so both graded runs match
-byte for byte.
+Writes one line (max 200 characters) to /output/entry.txt: the brief's ask,
+an original 3AM bounty-hunting one-liner, landed in a single read. No
+network, no randomness: every run writes the same text so both graded runs
+match byte for byte.
 """
 
 from pathlib import Path
